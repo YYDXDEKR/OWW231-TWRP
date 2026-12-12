@@ -3,6 +3,8 @@
 由 OWW251（Watch X2）那棵树派生，内核 / dtb / dtbo / 属性全部换成 **OWW231 本机 2026-10 固件** 的。
 平台同为 Qualcomm monaco（SDW4100 class），纯 32 位 arm、A-only、super 动态分区。
 
+> 本 fork 添加了圆形表盘（圆屏）布局支持：改用 watch_mdpi 主题 + 自定义圆屏 ui.xml，界面缩进到 466×466 圆屏的安全区内（四边各留 52px），避免按钮和文字被圆形边缘裁掉。
+
 | 项 | 值 |
 | --- | --- |
 | 机型 | OPPO Watch X |
