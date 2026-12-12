@@ -9,15 +9,16 @@
 #   * 本机没有 odm、没有 SD 卡槽，不要再写进去（写了只会报 mount 失败）
 #   * system/system_ext/vendor/product 这四个镜像带 ext4 的 shared_blocks 特性，
 #     内核只允许只读挂载（rw 会直接 EINVAL），所以必须加 fsflags=ro
-#   * /data 是 f2fs，默认不加密，直接挂
+#   * /data 是 f2fs，FBE 加密（aes-256-xts:aes-256-cts v2），靠 oww231_crypto.rc 拉起 keymaster/gatekeeper 解密
 #
 # mount_point        fstype   device                                    flags
 
 # ---- 动态分区（super 内） ----
 /system_root         ext4     /dev/block/mapper/system                  flags=display="System";logical;backup=1;fsflags=ro
 /system_ext          ext4     /dev/block/mapper/system_ext              flags=display="System_ext";logical;backup=1;fsflags=ro
-/vendor              ext4     /dev/block/mapper/vendor                  flags=display="Vendor";logical;backup=1;fsflags=ro
+/vendor              ext4     /dev/block/mapper/vendor                  flags=display="Vendor";logical;backup=1;fsflags=ro;mounttodecrypt
 /product             ext4     /dev/block/mapper/product                 flags=display="Product";logical;backup=1;fsflags=ro
+/vendor/firmware_mnt vfat     /dev/block/bootdevice/by-name/modem       flags=display="Firmware";backup=0;fsflags=ro;mounttodecrypt
 
 # ---- 物理分区 ----
 /super               emmc     /dev/block/bootdevice/by-name/super       flags=display="Super";backup=0;flashimg=1

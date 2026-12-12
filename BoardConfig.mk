@@ -169,11 +169,4 @@ TW_INCLUDE_FASTBOOTD := true
 TW_HAS_EDL_MODE := true
 TW_HAS_DOWNLOAD_MODE := true
 
-# ---------------------------------------------------------------------------
-# /data 加密：与 OWW251 树保持一致，先不编 crypto（先按 stock fstab 的
-# fileencryption=aes-256-xts 判断本机是否真加密）。若 Mount→Data 提示需要密码，
-# 再打开下面几行并补 vendor keymaster/gatekeeper blobs：
-#TW_INCLUDE_CRYPTO := true
-#TW_INCLUDE_CRYPTO_FBE := true
-#TW_INCLUDE_FBE_METADATA_DECRYPT := true
-#TW_CRYPTO_USE_SYSTEM_VOLD := true
+TW_INCLUDE_CRYPTO := true

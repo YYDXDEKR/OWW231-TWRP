@@ -1,3 +1,5 @@
+import /system/etc/init/oww231_crypto.rc
+
 # OPPO Watch X (OWW231) - recovery init 扩展
 # TWRP 的 init.rc 会 import /init.recovery.${ro.hardware}.rc，本机 ro.hardware=qcom。
 #
