@@ -125,10 +125,10 @@ TW_ROUND_SCREEN := true
 
 # 圆屏安全区：界面缩进到屏幕中间，四边各留 52px（466 - 2*52 = 362px 内容区）
 # 公式：X/Y_OFFSET = 边距 M；W/H_OFFSET = -2*M。想留更多边距就一起改大
-TW_X_OFFSET := 52
-TW_Y_OFFSET := 52
-TW_W_OFFSET := -104
-TW_H_OFFSET := -104
+TW_X_OFFSET := 0
+TW_Y_OFFSET := 0
+TW_W_OFFSET := 0
+TW_H_OFFSET := 0
 TW_EXTRA_LANGUAGES := true
 TW_DEFAULT_LANGUAGE := zh_CN
 TW_SCREEN_BLANK_ON_BOOT := true
