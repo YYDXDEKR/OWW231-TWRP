@@ -82,12 +82,12 @@
 		<variable name="screen_half_width" value="160"/>
 		<variable name="screen_height" value="320"/>
 		<variable name="status_height" value="20"/>
-		<variable name="header_height" value="20"/>
+		<variable name="header_height" value="28"/>
 		<variable name="navbar_height" value="52"/>
 		<variable name="content_width" value="304"/>
 		<variable name="content_half_width" value="148"/>
-		<variable name="back_button_x" value="70"/>
-		<variable name="console_button_x" value="250"/>
+		<variable name="back_button_x" value="104"/>
+		<variable name="console_button_x" value="216"/>
 		<variable name="indent" value="8"/>
 		<variable name="col1_x_left" value="8"/>
 		<variable name="col1_x_left_negative" value="156"/>
@@ -100,7 +100,7 @@
 		<variable name="status_topalign_header_y" value="0"/>
 		<variable name="status_centeralign_header_y" value="3"/>
 		<variable name="status_bottomalign_header_y" value="6"/>
-		<variable name="row1_header_y" value="%status_topalign_header_y%"/>
+		<variable name="row1_header_y" value="8"/>
 		<variable name="row2_header_y" value="20"/>
 		<variable name="row1_y" value="28"/>
 		<variable name="row1a_y" value="36"/>
@@ -326,7 +326,7 @@
 				<ctrlhighlight color="#0090CA80"/>
 				<layout1>
 					<keysize height="24" width="44"/>
-					<row1 key01="48:k:29" key02="48:c:27" long02=":c:3" key03="48:c:9" key04="44:k:105" key05="44:k:108" key06="44:k:103" key07="44:k:106"/>
+					<row1 key01="14:" key02="44:k:29" key03="44:c:27" long03=":c:3" key04="44:c:9" key05="40:k:105" key06="40:k:108" key07="40:k:103" key08="40:k:106" key09="14:"/>
 				</layout1>
 			</keyboard>
 		</template>
@@ -349,8 +349,8 @@
 					<keysize height="36" width="32"/>
 					<row1 key01="q" long01="1" key02="w" long02="2" key03="e" long03="3" key04="r" long04="4" key05="t" long05="5" key06="y" long06="6" key07="u" long07="7" key08="i" long08="8" key09="o" long09="9" key10="p" long10="0"/>
 					<row2 key01="16:" key02="a" long02="@" key03="s" long03="#" key04="d" long04="$" key05="f" long05="%" key06="g" long06="&amp;" key07="h" long07="*" key08="j" long08="-" key09="k" long09="+" key10="l" long10="_" key11="16:"/>
-					<row3 key01="48:layout2" key02="z" long02="!" key03="x" long03="&quot;" key04="c" long04="'" key05="v" long05=":" key06="b" long06=";" key07="n" long07="/" key08="m" long08="?" key09="48:c:8"/>
-					<row4 key01="48:layout3" key02="/" key03="160: " key04="." key05="48:action"/>
+					<row3 key01="22:" key02="40:layout2" key03="28:z" long03="!" key04="28:x" long04="&quot;" key05="28:c" long05="'" key06="28:v" long06=":" key07="28:b" long07=";" key08="28:n" long08="/" key09="28:m" long09="?" key10="40:c:8" key11="22:"/>
+					<row4 key01="48:" key02="38:layout3" key03="26:/" key04="96: " key05="26:." key06="38:action" key07="48:"/>
 					<keylabel key="0:layout2" text="Shift" resource="shift"/>
 					<keylabel key="0:layout3" text="?123"/>
 				</layout1>
@@ -358,8 +358,8 @@
 					<keysize height="36" width="32" capslock="0" revert_layout="1"/>
 					<row1 key01="Q" long01="1" key02="W" long02="2" key03="E" long03="3" key04="R" long04="4" key05="T" long05="5" key06="Y" long06="6" key07="U" long07="7" key08="I" long08="8" key09="O" long09="9" key10="P" long10="0"/>
 					<row2 key01="16:" key02="A" long02="@" key03="S" long03="#" key04="D" long04="$" key05="F" long05="%" key06="G" long06="&amp;" key07="H" long07="*" key08="J" long08="-" key09="K" long09="+" key10="L" long10="_" key11="16:"/>
-					<row3 key01="48:layout1" key02="Z" long02="!" key03="X" long03="&quot;" key04="C" long04="'" key05="V" long05=":" key06="B" long06=";" key07="N" long07="/" key08="M" long08="?" key09="48:c:8"/>
-					<row4 key01="48:layout3" key02="/" key03="160: " key04="." key05="48:action"/>
+					<row3 key01="22:" key02="40:layout1" key03="28:Z" long03="!" key04="28:X" long04="&quot;" key05="28:C" long05="'" key06="28:V" long06=":" key07="28:B" long07=";" key08="28:N" long08="/" key09="28:M" long09="?" key10="40:c:8" key11="22:"/>
+					<row4 key01="48:" key02="38:layout3" key03="26:/" key04="96: " key05="26:." key06="38:action" key07="48:"/>
 					<keylabel key="0:layout1" text="Shift" resource="shift_fill"/>
 					<keylabel key="0:layout3" text="?123"/>
 				</layout2>
@@ -367,8 +367,8 @@
 					<keysize height="36" width="32"/>
 					<row1 key01="1" key02="2" key03="3" key04="4" key05="5" key06="6" key07="7" key08="8" key09="9" key10="0"/>
 					<row2 key01="@" key02="#" key03="$" key04="%" key05="&amp;" key06="*" key07="-" key08="+" key09="(" key10=")"/>
-					<row3 key01="48:layout4" key02="!" key03="32:c:34" key04="'" key05=":" key06=";" key07="/" key08="?" key09="48:c:8"/>
-					<row4 key01="48:layout1" key02="," key03="160: " key04="." key05="48:action"/>
+					<row3 key01="22:" key02="40:layout4" key03="28:!" key04="28:c:34" key05="28:'" key06="28::" key07="28:;" key08="28:/" key09="28:?" key10="40:c:8" key11="22:"/>
+					<row4 key01="48:" key02="38:layout1" key03="26:," key04="96: " key05="26:." key06="38:action" key07="48:"/>
 					<keylabel key="0:layout1" text="ABC"/>
 					<keylabel key="0:layout4" text="~\{"/>
 				</layout3>
@@ -376,8 +376,8 @@
 					<keysize height="36" width="32"/>
 					<row1 key01="~" key02="`" key03="|" key04="32:" key05="32:" key06="32:" key07="%" key08="32:" key09="{" key10="}"/>
 					<row2 key01="32:" key02="32:" key03="32:" key04="32:" key05="32:" key06="^" key07="_" key08="=" key09="[" key10="]"/>
-					<row3 key01="48:layout3" key02="32:" key03="32:" key04="32:" key05="32:" key06="\" key07="&lt;" key08="&gt;" key09="48:c:8"/>
-					<row4 key01="48:layout1" key02="32:c:34" key03="160: " key04="." key05="48:action"/>
+					<row3 key01="22:" key02="40:layout3" key03="28:" key04="28:" key05="28:" key06="28:" key07="28:\" key08="28:&lt;" key09="28:&gt;" key10="40:c:8" key11="22:"/>
+					<row4 key01="48:" key02="38:layout1" key03="26:c:34" key04="96: " key05="26:." key06="38:action" key07="48:"/>
 					<keylabel key="0:layout1" text="ABC"/>
 					<keylabel key="0:layout3" text="?123"/>
 				</layout4>
